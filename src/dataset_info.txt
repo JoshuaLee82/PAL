@@ -1,0 +1,70 @@
+Data
+
+Patients
+Diagnosis
+APA
+Aldosterone-producing adenoma
+Benign tumor secreting aldosterone located in one adrenal gland.
+BHA
+Bilateral adrenal hyperplasia
+Often caused by aldosterone-producing micronodules located in both adrenal glands.
+Therapy
+Surgery
+Adrenalectomy is the removal of one adrenal gland.
+Medication
+Age (y) 
+Gender  
+Male
+Female
+"SBP (mmHg)" 
+Systolic blood pressure
+Blood pressure when the heart contracts and pumps blood into the arteries.
+"DBP (mmHg)" 
+Diastolic blood pressure
+Blood pressure when the heart relaxes
+"PRA (ng/ml/h)"     
+Plasma renin activity 
+Measures the enzymatic capability of renin by tracking how much of a protein called Angiotensin I it can generate over a specific period of time
+"PAC (pg/ml)"    
+Plasma aldosterone concentration
+Measures concentration of aldosterone in blood    
+ARR     
+Aldosterone-renin ratio = PRA/PAC
+High ratio indicates PA because this means there is a lot more aldosterone than renin.
+"K (mEq/L)"        
+Potassium
+Aldosterone causes kidneys to retain sodium and excrete potassium.
+"Urinay aldosterone (<83><CA>g/day)"       
+"ARR after 50 mg captopril loading"     
+Captopril is an ACE inhibitor used to reduce blood pressure.
+PA patients will experience a smaller decrease in blood pressure than normal patients.
+"PRA after furosemide standing test"  
+The furosemide standing test is designed to stimulate renin production by rapidly reducing blood volume and sodium levels.
+Low PRA after test indicates that renin activity is saturated with aldosterone production. 
+"PAC after saline load test"      
+Increases sodium to determine if aldosterone production will be regulated. 
+PAC reduction rate after saline infusion test (%)       
+LI before ACTH stimulation      
+Lateralization index determines if PA is caused by one or both adrenal glands.
+LI after ACTH stimulation       
+ACTH stimulation encourages adrenal glands to produce more aldosterone and cortisol.
+CSI before ACTH stimulation   
+Contralateral suppression index determines if PA is caused by one or both adrenal glands. 
+CSI after ACTH stimulation      
+PAC on APA side before ACTH stimulation 
+PAC on contralateral side before ACTH stimulation
+PAC on APA side after ACTH stimulation 
+PAC on contralateral side after ACTH stimulation
+KCNJ5   
+Specific mutation (ex. G151R means G at position 151 was substituted with A).
+Deletion mutation
+WT (wild type)
+ATP1A1  
+ATP2B3  
+CACNA1D 
+Antihypertensive agents at diagnosis
+Number of medications for reducing high blood pressure.
+Antihypertensive agents after treatment
+"SBP after surgery (mmHg)" 
+Determines if the patient was clinically cured (high blood pressure lowered).
+"DBP after surgery (mmHg)"
