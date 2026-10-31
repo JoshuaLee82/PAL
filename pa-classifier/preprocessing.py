@@ -11,4 +11,4 @@ def preprocess(df: pd.DataFrame) -> pd.DataFrame:
     if (numeric.notna().sum()):
       df[column] = numeric.fillna(numeric.mean())
 
-  return df
+  return df.drop(columns=["Patients", "Diagnosis"]), df["Diagnosis"]

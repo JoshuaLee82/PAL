@@ -6,6 +6,7 @@ from pathlib import Path
 import pandas as pd
 
 from preprocessing import preprocess
+from model import train_lr
 from model import create_model
 
 
@@ -28,9 +29,12 @@ def main(argv: list[str]) -> int:
     return 1
 
   try:
-    df = preprocess(pd.read_csv(data_path))
+    x, y = preprocess(pd.read_csv(data_path))
+    print(x, y)
 
     model = create_model(model_choice)
+
+    train_lr(model, x, y)
   except ValueError as error:
     print(str(error))
     return 1
