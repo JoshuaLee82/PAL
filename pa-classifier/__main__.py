@@ -28,9 +28,7 @@ def main(argv: list[str]) -> int:
     return 1
 
   try:
-    df = pd.read_csv(data_path)
-
-    preprocess(df)
+    df = preprocess(pd.read_csv(data_path))
 
     model = create_model(model_choice)
   except ValueError as error:
