@@ -32,10 +32,10 @@ def main(argv: list[str]) -> int:
     x, y = preprocess(pd.read_csv(data_path))
     print(x, y)
 
-    # removed "l2"
-    # small C leads to underfit; large C leads to overfit
-    for l1_ratio in [1.0]:
-      for C in [0.01, 0.05, 0.1, 0.15, 0.2, 0.5]:
+    # removed "l1"
+    # small C leads to underfit; large C leads to overfit; C = 0.1 has the highest AUROC score.
+    for l1_ratio in [0.0]:
+      for C in [0.05, 0.075, 0.1, 0.125, 0.15, 0.175]:
         print(f"l1_ratio: {l1_ratio}, C: {C}")
         model = create_model(model_choice, l1_ratio, C)
 
