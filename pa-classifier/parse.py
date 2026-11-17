@@ -2,7 +2,7 @@ import argparse
 import csv
 
 def convert_to_csv(input_file, output_file):
-    with open(input_file, "r", encoding="utf-8-sig", newline="") as source:
+    with open(input_file, "r", encoding="cp932", newline="") as source:
         with open(output_file, "w", encoding="utf-8", newline="") as destination:
             reader = csv.reader(source, delimiter="\t")
             writer = csv.writer(destination)
