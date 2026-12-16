@@ -1,4 +1,4 @@
-## PA-Classifier
+## PAL
 
 Create a python virtual environment:
 
@@ -12,4 +12,4 @@ Install packages:
 
 Run the classifier:
 
-`python pa-classifier --model <model_choice> --data <data_path>`
+`python pal --model <model_choice> --data <data_path>`
