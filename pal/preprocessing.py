@@ -34,6 +34,9 @@ def preprocess(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.Series]:
 
   df = df.replace("ND", np.nan)
 
+  # outlier serum potassium value of 63.0 
+  df.loc[df["K (mEq/L)"] > 10, "K (mEq/L)"] = np.nan
+
   for column in df.columns:
     numeric = pd.to_numeric(df[column], errors="coerce")
 

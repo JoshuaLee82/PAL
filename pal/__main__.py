@@ -8,13 +8,17 @@ from model import train_lr
 from model import create_model
 
 def main(argv: list[str]) -> int:
-  parser = argparse.ArgumentParser(description="PA Classifier: Model for primary aldosteronism disease subtype classification into either unilateral or bilateral")
-  parser.add_argument("--model", required=True, help="Model choice: catboost, logistic-regression")
+  parser = argparse.ArgumentParser(description="PAL: Model for primary aldosteronism disease subtype classification into either unilateral or bilateral")
+  parser.add_argument("--model", required=True, help="Model choice: logistic-regression, random-forest, gradient-boost")
+  parser.add_argument("--log", action = "store_true", help = "Perform transformation on features with skewed distributions")
+  parser.add_argument("--cv", action = "store_true", help = "Run nested cross-validation")
   parser.add_argument("--data", default="data/ipa-dataset.csv", help="Path to data CSV file")
 
   args = parser.parse_args(argv)
 
   model_choice = args.model
+  transform = args.log
+  nested = args.cv
   data_path = Path(args.data)
 
   if not os.path.isfile(data_path):
@@ -29,18 +33,8 @@ def main(argv: list[str]) -> int:
     X, y = preprocess(pd.read_csv(data_path, header = 1))
     print(X, y)
 
-    # removed "l1"
-    # small C leads to underfit; large C leads to overfit; C = 0.1 has the highest AUROC score.
-    # for l1_ratio in [0.0]:
-    #   for C in [0.05, 0.075, 0.1, 0.125, 0.15, 0.175]:
-    #     print(f"l1_ratio: {l1_ratio}, C: {C}")
-    #     model = create_model(model_choice, l1_ratio, C)
-
-    #     train_lr(model, X, y)
-
-    # baseline model
-    model = create_model(model_choice)
-    train_lr(model, X, y)
+    model = create_model(model_choice = model_choice, transform = transform)
+    train_lr(model, X, y, nested)
 
   except ValueError as error:
     print(str(error))

@@ -12,7 +12,7 @@ def convert_to_csv(input_file, output_file):
                     writer.writerow([value.strip() for value in row])
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Convert tab-separated text to CSV.")
+    parser = argparse.ArgumentParser(description="Convert tab-separated text to CSV")
     parser.add_argument("input_file", help="Path to the raw text file")
     parser.add_argument("output_file", help="Path to the output CSV file")
     args = parser.parse_args()
